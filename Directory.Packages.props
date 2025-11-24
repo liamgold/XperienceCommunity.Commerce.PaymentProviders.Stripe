@@ -6,7 +6,7 @@
   <ItemGroup>
     <!-- Production dependencies -->
     <PackageVersion Include="XperienceCommunity.Commerce.PaymentProviders.Core" Version="0.1.0-beta" />
-    <PackageVersion Include="Stripe.net" Version="49.0.0" />
+    <PackageVersion Include="Stripe.net" Version="50.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.0" />
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.10" />
